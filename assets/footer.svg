@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 120" width="840" height="120" role="img" aria-labelledby="t d">
+  <title id="t">Connection closed</title>
+  <desc id="d">A data packet travels from aji to you, then the terminal prints: connection to kaklabs.com closed by foreign host.</desc>
+  <defs>
+    <linearGradient id="trail" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7FE3C8" stop-opacity="0"/>
+      <stop offset="1" stop-color="#7FE3C8" stop-opacity="0.8"/>
+    </linearGradient>
+    <clipPath id="panel"><rect x="1" y="1" width="838" height="118" rx="14"/></clipPath>
+  </defs>
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+    .host { fill: #8B949E; font-size: 12px; }
+    .msg { fill: #E6EDF3; font-size: 14px; }
+    .bye { fill: #7FE3C8; font-size: 12px; }
+
+    .packet { animation: travel 2.4s cubic-bezier(.6,0,.4,1) 0.4s both; }
+    .wire { stroke-dasharray: 760; animation: draw 0.8s ease-out both; }
+    .end { animation: hit 0.6s ease-out 2.7s both; }
+    .closed { animation: fade 0.6s ease-out 3.0s both; }
+    .thanks { animation: fade 0.6s ease-out 3.5s both; }
+
+    @keyframes travel { 0% { opacity: 0; transform: translateX(0); } 8% { opacity: 1; } 92% { opacity: 1; } 100% { opacity: 0; transform: translateX(712px); } }
+    @keyframes draw { from { stroke-dashoffset: 760; } to { stroke-dashoffset: 0; } }
+    @keyframes hit { 0% { fill: #FFFFFF; } 100% { fill: #7FE3C8; } }
+    @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+      .packet { display: none; }
+    }
+  </style>
+
+  <g clip-path="url(#panel)">
+    <rect width="840" height="120" fill="#12161D"/>
+
+    <line class="wire" x1="44" y1="40" x2="796" y2="40" stroke="#2A313C" stroke-width="2"/>
+    <circle cx="44" cy="40" r="6" fill="#5A6270"/>
+    <circle class="end" cx="796" cy="40" r="6" fill="#7FE3C8"/>
+    <text x="44" y="24" class="host">aji@kaklabs</text>
+    <text x="796" y="24" text-anchor="end" class="host">you</text>
+
+    <g class="packet">
+      <rect x="0" y="37" width="60" height="6" rx="3" fill="url(#trail)"/>
+      <rect x="54" y="35" width="10" height="10" rx="2" fill="#C5F1E6"/>
+    </g>
+
+    <text x="44" y="84" class="msg closed">Connection to kaklabs.com closed by foreign host.</text>
+    <text x="44" y="106" class="bye thanks">$ exit 0  # thanks for scanning</text>
+  </g>
+  <rect x="1" y="1" width="838" height="118" rx="14" fill="none" stroke="#2A313C" stroke-width="2"/>
+</svg>
