@@ -31,12 +31,13 @@ aji@kaklabs:~$ ls -la ~/projects --sort=impact
 ```text
 [*] loading key ........................ ok
 [*] verifying signature ................ valid
-[*] decrypting 4 records ............... done
+[*] decrypting 5 records ............... done
 [+] plaintext follows
 ```
 
+- **KAK Labs**, security and Rails consulting: [kaklabs.com](https://kaklabs.com)
+- **Lab notes**, my technical blog: [kaklabs.com/blog](https://kaklabs.com/blog/)
 - **KAK Tools**, my personal toolbox: [tools.kaklabs.com](https://tools.kaklabs.com)
-- **KAK Labs**, my technical blog: [kaklabs.com](https://kaklabs.com)
 - **Home**, more about me: [kuntoaji.id](https://kuntoaji.id)
 - **Mail**, say hello: [kuntoaji@kaklabs.com](mailto:kuntoaji@kaklabs.com)
 
